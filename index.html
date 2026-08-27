@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Colégio da Polícia Militar</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #222;
+        }
+
+        /* Link de acessibilidade */
+        .pular-conteudo {
+            position: absolute;
+            top: -50px;
+            left: 10px;
+
+            background-color: #ffffff;
+            color: #000000;
+
+            padding: 10px;
+            font-weight: bold;
+        }
+
+        .pular-conteudo:focus {
+            top: 10px;
+        }
+
+        header {
+            background-color: #243447;
+            color: white;
+
+            padding: 30px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #182433;
+
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+
+            padding: 10px 15px;
+        }
+
+        nav a:hover {
+            background-color: #34495e;
+        }
+
+        main {
+            max-width: 900px;
+
+            margin: 30px auto;
+            padding: 20px;
+
+            background-color: white;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            color: #243447;
+        }
+
+        .botao {
+            background-color: #243447;
+            color: white;
+
+            border: none;
+            padding: 12px 20px;
+
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        /*
+        Destaque para quem estiver
+        navegando pelo teclado
+        */
+
+        a:focus,
+        button:focus {
+            outline: 4px solid #ffcc00;
+            outline-offset: 4px;
+        }
+
+        footer {
+            background-color: #182433;
+            color: white;
+
+            text-align: center;
+            padding: 20px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Primeiro elemento acessível pelo TAB -->
+    <a href="#conteudo" class="pular-conteudo">
+        Pular para o conteúdo
+    </a>
+
+
+    <header id="inicio">
+
+        <h1>Colégio da Polícia Militar</h1>
+
+        <p>Educação, disciplina e conhecimento</p>
+
+    </header>
+
+
+    <nav aria-label="Menu principal">
+
+        <a href="#inicio">Início</a>
+
+        <a href="#colegio">O Colégio</a>
+
+        <a href="#atividades">Atividades</a>
+
+        <a href="#contato">Contato</a>
+
+    </nav>
+
+
+    <main id="conteudo">
+
+        <section id="colegio">
+
+            <h2>O Colégio</h2>
+
+            <p>
+                O Colégio da Polícia Militar oferece aos estudantes
+                diferentes oportunidades de aprendizagem e desenvolvimento.
+            </p>
+
+            <p>
+                Este site foi desenvolvido como uma atividade prática
+                para o estudo de HTML, CSS, semântica e acessibilidade.
+            </p>
+
+            <a href="#atividades">
+                Conheça nossas atividades
+            </a>
+
+        </section>
+
+
+        <section id="atividades">
+
+            <h2>Atividades</h2>
+
+            <p>
+                Os estudantes participam de atividades relacionadas
+                às diferentes áreas do conhecimento.
+            </p>
+
+            <ul>
+                <li>Matemática</li>
+                <li>Programação</li>
+                <li>Projetos científicos</li>
+                <li>Atividades esportivas</li>
+            </ul>
+
+            <button class="botao">
+                Saiba mais
+            </button>
+
+        </section>
+
+
+        <section id="contato">
+
+            <h2>Contato</h2>
+
+            <p>
+                Para mais informações, utilize uma das opções abaixo.
+            </p>
+
+            <p>
+                <a href="mailto:colegio@exemplo.com">
+                    Enviar e-mail
+                </a>
+            </p>
+
+            <p>
+                <a href="#inicio">
+                    Voltar ao início
+                </a>
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            Atividade de Programação Front-End
+        </p>
+
+        <p>
+            Colégio da Polícia Militar
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
